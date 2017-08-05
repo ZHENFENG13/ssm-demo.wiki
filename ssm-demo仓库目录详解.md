@@ -2,12 +2,13 @@
 
 ###### 简介
 
+```
 ssm-demo
     ├── ssm-demo
     ├── ssm-login
     └── ssm-maven
-
-ssm-demo仓库下会有三个项目，如上图，ssm-demo为普通的JavaWeb工程，并没有引入maven管理项目， 而ssm-maven则为maven改造后的项目，使用maven统一管理项目jar包及项目构建，后续的优化都在这个项目里做。
+```
+ssm-demo仓库下会有三个项目，如上图，**ssm-demo为普通的JavaWeb工程，并没有引入maven管理项目， 而ssm-maven则为maven改造后的项目**，使用maven统一管理项目jar包及项目构建，后续的优化都在这个项目里做。
 
 ###### 目录结构
 
