@@ -1,1 +1,1 @@
-如果你在使用或学习过程中遇到任何问题，请提交问题至[问题反馈](https://github.com/ZHENFENG13/ssm-demo/issues)中，感谢你的反馈。
+如果你在使用或学习过程中遇到任何问题，请提交问题至[问题反馈](https://github.com/ZHENFENG13/ssm-demo/issues/new)中，感谢你的反馈。
